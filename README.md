@@ -1,0 +1,97 @@
+# FAIR Appraisers MCP Server
+
+Public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) connector for discovering U.S. personal-property appraiser candidate profiles from the [FAIR Appraisers](https://fairappraisers.org/) public registry.
+
+- **Hosted Remote Endpoint (Streamable HTTP, No Auth):** `https://mcp.fairappraisers.org/mcp`
+- **Documentation & Setup Guide:** [https://fairappraisers.org/mcp/](https://fairappraisers.org/mcp/)
+- **Official MCP Registry Namespace:** `org.fairappraisers/mcp`
+- **Machine Discovery:** [https://fairappraisers.org/.well-known/mcp.json](https://fairappraisers.org/.well-known/mcp.json) · [https://mcp.fairappraisers.org/.well-known/mcp.json](https://mcp.fairappraisers.org/.well-known/mcp.json)
+- **Health Check:** [https://mcp.fairappraisers.org/health](https://mcp.fairappraisers.org/health)
+- **Public REST OpenAPI Spec:** [https://fairappraisers.org/openapi.json](https://fairappraisers.org/openapi.json)
+
+## Overview
+
+The FAIR Appraisers MCP server gives AI assistants read-only access to public directory profiles across the United States (fine art, antiques, jewelry, collectibles, and general personal property), compiled from public association records (ASA, ISA, NAJA), public listings, and appraisers' own websites.
+
+- **Read-only & auth-free:** No API key or account is required to query the public endpoint.
+- **No paid ranking:** FAIR does not rank appraisers by payment.
+- **Boundary:** FAIR surfaces candidate public registry profiles and comparison signals. It does not appraise items, certify appraisers or reports, or guarantee acceptance by an insurer, court, lender, or tax authority.
+
+## Connect via Remote MCP
+
+Point any MCP client that supports Streamable HTTP to:
+
+```text
+https://mcp.fairappraisers.org/mcp
+```
+
+Example client configuration:
+
+```json
+{
+  "mcpServers": {
+    "fair-appraisers": {
+      "type": "streamable-http",
+      "url": "https://mcp.fairappraisers.org/mcp"
+    }
+  }
+}
+```
+
+## Available Tools
+
+All tools are annotated `readOnlyHint: true` and `destructiveHint: false`. They do not create leads, send messages, submit reviews, claim profiles, or expose private/admin fields.
+
+### 1. `search_appraisers`
+
+Search public FAIR directory profiles by location, ZIP code, state, specialty, intended use, and radius.
+
+Parameters:
+- `location` (string, optional): City/state or place name (e.g., `Des Moines, IA`).
+- `zip` (string, optional): U.S. ZIP code for radius search.
+- `state` (string, optional): Two-letter U.S. state code (e.g., `TX`).
+- `specialty` (string, optional): Category such as `fine art`, `jewelry`, `antiques`, `estate`, or `insurance`.
+- `intended_use` (string, optional): Formal-use context such as `estate`, `insurance`, `donation`, `IRS`, `court`, `lending`, or `tax`.
+- `radius_miles` (number, optional, `1`–`250`): Search radius when `location` or `zip` is provided.
+- `q` (string, optional): Text query across public profile fields.
+- `limit` (integer, optional, `1`–`25`): Maximum number of profiles to return.
+
+### 2. `get_appraiser_profile`
+
+Fetch one public FAIR appraiser registry profile by member ID, returning public source, status, fee-model metadata, and the profile correction link.
+
+Parameters:
+- `id` (string, required): FAIR directory member ID.
+
+### 3. `explain_appraiser_routing`
+
+Explain what questions and profile signals to compare for a formal appraisal need (scope, USPAP-related education where relevant, fee basis, conflicts, and receiving-institution requirements) without treating FAIR as a certifying body.
+
+Parameters:
+- `intended_use` (string, optional): e.g., `estate`, `insurance`, `donation`, `IRS`, `court`, `lending`, `tax`.
+- `object_type` (string, optional): e.g., `painting`, `jewelry`, `antique furniture`, `collectibles`.
+- `location` (string, optional): User location or service area.
+
+## Example Prompts
+
+- *"Use FAIR to find fine art appraisers near Des Moines, Iowa."*
+- *"I need a jewelry appraiser near Austin, TX for insurance documentation."*
+- *"Find antique appraisers in Pennsylvania using FAIR."*
+- *"How should I compare appraisers for an IRS charitable donation appraisal of a painting?"*
+- *"Show me the public FAIR profile for `<member-id>`."*
+
+## Related FAIR Resources
+
+- [FAIR Appraisers Home](https://fairappraisers.org/)
+- [FAIR MCP Connector Documentation](https://fairappraisers.org/mcp/)
+- [2026 Appraisal Fee Report](https://fairappraisers.org/fee-transparency-index/)
+- [How to Verify an Appraiser](https://fairappraisers.org/how-to-verify-an-appraiser/)
+- [Privacy Policy](https://fairappraisers.org/privacy/) · [Terms](https://fairappraisers.org/terms/) · [Listing Policy](https://fairappraisers.org/policies/listing/) · [Corrections Policy](https://fairappraisers.org/trust/corrections-updates-policy/)
+
+## Open Research Dataset (CC BY 4.0)
+
+This repository also mirrors the aggregated, zero-PII benchmark data from the **2026 Appraisal Fee Report** under [`datasets/fee-report-2026/`](datasets/fee-report-2026/):
+
+- **Interactive Index & Methodology:** https://fairappraisers.org/fee-transparency-index/
+- **Appraiser Verification Checklist:** https://fairappraisers.org/how-to-verify-an-appraiser/
+- **Kaggle Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/appraisily/2026-u-s-appraisal-fee-transparency-report

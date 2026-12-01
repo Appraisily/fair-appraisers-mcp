@@ -1,0 +1,83 @@
+section,label,value,denominator,share,source_date
+coverage,public appraiser profiles,6576,,,2026-10-21
+coverage,jurisdictions represented,50,,,2026-10-21
+coverage,profiles with a website link,4310,6576,0.6554,2026-10-21
+coverage,profiles with a fee on their own website,200,6576,0.0304,2026-10-11
+coverage,profiles with a website that publish a fee there,200,4310,0.0464,2026-10-11
+coverage,profiles with fee terms in the registry record,16,6576,0.0024,2026-10-21
+coverage,profiles FAIR has verified,0,6576,,2026-10-21
+hourly,fine_art.median_usd_per_hour,200,25,,2026-10-11
+hourly,fine_art.p25_usd_per_hour,150,25,,2026-10-11
+hourly,fine_art.p75_usd_per_hour,300,25,,2026-10-11
+hourly,jewelry_gems.median_usd_per_hour,180,56,,2026-10-11
+hourly,jewelry_gems.p25_usd_per_hour,125,56,,2026-10-11
+hourly,jewelry_gems.p75_usd_per_hour,250,56,,2026-10-11
+hourly,general_personal_property.median_usd_per_hour,163,14,,2026-10-11
+hourly,general_personal_property.p25_usd_per_hour,150,14,,2026-10-11
+hourly,general_personal_property.p75_usd_per_hour,199,14,,2026-10-11
+hourly,antiques_decorative.median_usd_per_hour,150,11,,2026-10-11
+hourly,antiques_decorative.p25_usd_per_hour,125,11,,2026-10-11
+hourly,antiques_decorative.p75_usd_per_hour,213,11,,2026-10-11
+hourly,all.median_usd_per_hour,175,112,,2026-10-11
+hourly,all.p25_usd_per_hour,133,112,,2026-10-11
+hourly,all.p75_usd_per_hour,250,112,,2026-10-11
+structure_mentions,hourly,117,200,0.585,2026-10-11
+structure_mentions,perItem,92,200,0.46,2026-10-11
+structure_mentions,startsAt,50,200,0.25,2026-10-11
+structure_mentions,consultation,41,200,0.205,2026-10-11
+structure_mentions,minimum,67,200,0.335,2026-10-11
+structure_mentions,flat,15,200,0.075,2026-10-11
+structure_mentions,online,14,200,0.07,2026-10-11
+structure_mentions,travel,13,200,0.065,2026-10-11
+structure_mentions,nonContingent,5,200,0.025,2026-10-11
+structure_mix,hourlyOnly,71,200,0.355,2026-10-11
+structure_mix,hourlyPlusFlatOrItem,46,200,0.23,2026-10-11
+structure_mix,flatOrItemOnly,53,200,0.265,2026-10-11
+structure_mix,neither,30,200,0.15,2026-10-11
+state_website_fee,CA,24,739,0.0325,2026-11-08
+state_website_fee,TX,15,512,0.0293,2026-11-08
+state_website_fee,FL,11,406,0.0271,2026-11-08
+state_website_fee,PA,8,216,0.037,2026-11-08
+state_website_fee,NY,7,329,0.0213,2026-11-08
+state_website_fee,CO,5,155,0.0323,2026-11-08
+state_website_fee,MI,5,121,0.0413,2026-11-08
+state_website_fee,TN,5,113,0.0442,2026-11-08
+state_website_fee,OR,5,99,0.0505,2026-11-08
+state_website_fee,NC,4,131,0.0305,2026-11-08
+state_website_fee,AZ,4,115,0.0348,2026-11-08
+state_website_fee,MN,4,85,0.0471,2026-11-08
+state_website_fee,IL,3,243,0.0123,2026-11-08
+state_website_fee,OH,3,198,0.0152,2026-11-08
+state_website_fee,GA,3,196,0.0153,2026-11-08
+state_website_fee,WA,3,116,0.0259,2026-11-08
+state_website_fee,MA,3,107,0.028,2026-11-08
+state_website_fee,NM,3,75,0.04,2026-11-08
+state_website_fee,MT,3,21,0.1429,2026-11-08
+state_website_fee,VA,2,136,0.0147,2026-11-08
+state_website_fee,NJ,2,118,0.0169,2026-11-08
+state_website_fee,MD,2,112,0.0179,2026-11-08
+state_website_fee,WI,2,109,0.0183,2026-11-08
+state_website_fee,MO,2,90,0.0222,2026-11-08
+state_website_fee,OK,2,67,0.0299,2026-11-08
+state_website_fee,IN,2,65,0.0308,2026-11-08
+state_website_fee,NV,2,53,0.0377,2026-11-08
+state_website_fee,IA,2,47,0.0426,2026-11-08
+state_website_fee,AR,2,37,0.0541,2026-11-08
+state_website_fee,NE,2,33,0.0606,2026-11-08
+state_website_fee,NH,2,29,0.069,2026-11-08
+state_website_fee,ME,2,25,0.08,2026-11-08
+state_website_fee,SC,1,84,0.0119,2026-11-08
+state_website_fee,CT,1,82,0.0122,2026-11-08
+state_website_fee,KY,1,56,0.0179,2026-11-08
+state_website_fee,KS,1,43,0.0233,2026-11-08
+state_website_fee,RI,1,39,0.0256,2026-11-08
+state_website_fee,DC,1,37,0.027,2026-11-08
+state_website_fee,ID,1,37,0.027,2026-11-08
+state_website_fee,HI,1,26,0.0385,2026-11-08
+state_website_fee,VT,1,16,0.0625,2026-11-08
+state_website_fee,DE,1,12,0.0833,2026-11-08
+associations,profiles with any association record,3711,6575,,2026-11-08
+associations,ASA,2480,6575,,2026-11-08
+associations,NAJA,719,6575,,2026-11-08
+associations,ISA,557,6575,,2026-11-08
+associations,AAA,0,6575,,2026-11-08

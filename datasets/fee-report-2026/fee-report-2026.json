@@ -1,0 +1,468 @@
+{
+  "schemaVersion": "fair-fee-report-v1",
+  "title": "2026 Appraisal Fee Report",
+  "capturedAt": "2026-10-21T07:11:09.630Z",
+  "websiteFeeCheckedOn": "2026-10-11",
+  "membersBuildAt": "2026-11-08T23:27:05.598Z",
+  "coverage": {
+    "sourceDate": "2026-10-21",
+    "totalProfiles": 6576,
+    "jurisdictionsRepresented": 50,
+    "profilesWithWebsite": 4310,
+    "websiteShare": 0.6554,
+    "profilesWithWebsiteFee": 200,
+    "websiteFeeShareOfAll": 0.0304,
+    "websiteFeeShareOfWebsites": 0.0464,
+    "profilesWithRegistryFeeTerms": 16,
+    "registryFeeTermsShare": 0.0024,
+    "verifiedProfiles": 0
+  },
+  "hourly": {
+    "sourceDate": "2026-10-11",
+    "unit": "USD per hour; median of each website's lowest posted hourly rate; low/high = 25th/75th percentile",
+    "groups": [
+      {
+        "key": "fine_art",
+        "label": "fine art",
+        "sites": 25,
+        "median": 200,
+        "low": 150,
+        "high": 300
+      },
+      {
+        "key": "jewelry_gems",
+        "label": "jewelry and gem",
+        "sites": 56,
+        "median": 180,
+        "low": 125,
+        "high": 250
+      },
+      {
+        "key": "general_personal_property",
+        "label": "personal property",
+        "sites": 14,
+        "median": 163,
+        "low": 150,
+        "high": 199
+      },
+      {
+        "key": "antiques_decorative",
+        "label": "antiques and decorative arts",
+        "sites": 11,
+        "median": 150,
+        "low": 125,
+        "high": 213
+      },
+      {
+        "key": "all",
+        "label": "art, antique and jewelry",
+        "sites": 112,
+        "median": 175,
+        "low": 133,
+        "high": 250
+      }
+    ]
+  },
+  "structureMentions": {
+    "sourceDate": "2026-10-11",
+    "denominator": 200,
+    "rows": [
+      {
+        "key": "hourly",
+        "label": "An hourly rate",
+        "count": 117,
+        "share": 0.585
+      },
+      {
+        "key": "perItem",
+        "label": "Per-item / first-item / additional-item pricing",
+        "count": 92,
+        "share": 0.46
+      },
+      {
+        "key": "startsAt",
+        "label": "\"Starts at\" / \"from $\" pricing",
+        "count": 50,
+        "share": 0.25
+      },
+      {
+        "key": "consultation",
+        "label": "A consultation or verbal-opinion fee",
+        "count": 41,
+        "share": 0.205
+      },
+      {
+        "key": "minimum",
+        "label": "A minimum charge",
+        "count": 67,
+        "share": 0.335
+      },
+      {
+        "key": "flat",
+        "label": "A flat or fixed fee (wording \"flat\"/\"fixed\")",
+        "count": 15,
+        "share": 0.075
+      },
+      {
+        "key": "online",
+        "label": "An online, virtual, photo or video option",
+        "count": 14,
+        "share": 0.07
+      },
+      {
+        "key": "travel",
+        "label": "Travel or mileage charges",
+        "count": 13,
+        "share": 0.065
+      },
+      {
+        "key": "nonContingent",
+        "label": "An explicit statement that the fee is never a percentage of value / not contingent",
+        "count": 5,
+        "share": 0.025
+      }
+    ]
+  },
+  "structureMix": {
+    "sourceDate": "2026-10-11",
+    "denominator": 200,
+    "rows": [
+      {
+        "key": "hourlyOnly",
+        "label": "Hourly only",
+        "count": 71,
+        "share": 0.355
+      },
+      {
+        "key": "hourlyPlusFlatOrItem",
+        "label": "Hourly plus flat or per item",
+        "count": 46,
+        "share": 0.23
+      },
+      {
+        "key": "flatOrItemOnly",
+        "label": "Flat or per item only",
+        "count": 53,
+        "share": 0.265
+      },
+      {
+        "key": "neither",
+        "label": "Neither keyword (ranges, \"starts at\", project quotes)",
+        "count": 30,
+        "share": 0.15
+      }
+    ]
+  },
+  "statesWithWebsiteFee": {
+    "sourceDate": "2026-11-08",
+    "membersProfiles": 6575,
+    "feeProfilesJoined": 200,
+    "rows": [
+      {
+        "state": "CA",
+        "websiteFeeProfiles": 24,
+        "allProfiles": 739,
+        "share": 0.0325
+      },
+      {
+        "state": "TX",
+        "websiteFeeProfiles": 15,
+        "allProfiles": 512,
+        "share": 0.0293
+      },
+      {
+        "state": "FL",
+        "websiteFeeProfiles": 11,
+        "allProfiles": 406,
+        "share": 0.0271
+      },
+      {
+        "state": "PA",
+        "websiteFeeProfiles": 8,
+        "allProfiles": 216,
+        "share": 0.037
+      },
+      {
+        "state": "NY",
+        "websiteFeeProfiles": 7,
+        "allProfiles": 329,
+        "share": 0.0213
+      },
+      {
+        "state": "CO",
+        "websiteFeeProfiles": 5,
+        "allProfiles": 155,
+        "share": 0.0323
+      },
+      {
+        "state": "MI",
+        "websiteFeeProfiles": 5,
+        "allProfiles": 121,
+        "share": 0.0413
+      },
+      {
+        "state": "TN",
+        "websiteFeeProfiles": 5,
+        "allProfiles": 113,
+        "share": 0.0442
+      },
+      {
+        "state": "OR",
+        "websiteFeeProfiles": 5,
+        "allProfiles": 99,
+        "share": 0.0505
+      },
+      {
+        "state": "NC",
+        "websiteFeeProfiles": 4,
+        "allProfiles": 131,
+        "share": 0.0305
+      },
+      {
+        "state": "AZ",
+        "websiteFeeProfiles": 4,
+        "allProfiles": 115,
+        "share": 0.0348
+      },
+      {
+        "state": "MN",
+        "websiteFeeProfiles": 4,
+        "allProfiles": 85,
+        "share": 0.0471
+      },
+      {
+        "state": "IL",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 243,
+        "share": 0.0123
+      },
+      {
+        "state": "OH",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 198,
+        "share": 0.0152
+      },
+      {
+        "state": "GA",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 196,
+        "share": 0.0153
+      },
+      {
+        "state": "WA",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 116,
+        "share": 0.0259
+      },
+      {
+        "state": "MA",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 107,
+        "share": 0.028
+      },
+      {
+        "state": "NM",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 75,
+        "share": 0.04
+      },
+      {
+        "state": "MT",
+        "websiteFeeProfiles": 3,
+        "allProfiles": 21,
+        "share": 0.1429
+      },
+      {
+        "state": "VA",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 136,
+        "share": 0.0147
+      },
+      {
+        "state": "NJ",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 118,
+        "share": 0.0169
+      },
+      {
+        "state": "MD",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 112,
+        "share": 0.0179
+      },
+      {
+        "state": "WI",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 109,
+        "share": 0.0183
+      },
+      {
+        "state": "MO",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 90,
+        "share": 0.0222
+      },
+      {
+        "state": "OK",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 67,
+        "share": 0.0299
+      },
+      {
+        "state": "IN",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 65,
+        "share": 0.0308
+      },
+      {
+        "state": "NV",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 53,
+        "share": 0.0377
+      },
+      {
+        "state": "IA",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 47,
+        "share": 0.0426
+      },
+      {
+        "state": "AR",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 37,
+        "share": 0.0541
+      },
+      {
+        "state": "NE",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 33,
+        "share": 0.0606
+      },
+      {
+        "state": "NH",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 29,
+        "share": 0.069
+      },
+      {
+        "state": "ME",
+        "websiteFeeProfiles": 2,
+        "allProfiles": 25,
+        "share": 0.08
+      },
+      {
+        "state": "SC",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 84,
+        "share": 0.0119
+      },
+      {
+        "state": "CT",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 82,
+        "share": 0.0122
+      },
+      {
+        "state": "KY",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 56,
+        "share": 0.0179
+      },
+      {
+        "state": "KS",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 43,
+        "share": 0.0233
+      },
+      {
+        "state": "RI",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 39,
+        "share": 0.0256
+      },
+      {
+        "state": "DC",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 37,
+        "share": 0.027
+      },
+      {
+        "state": "ID",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 37,
+        "share": 0.027
+      },
+      {
+        "state": "HI",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 26,
+        "share": 0.0385
+      },
+      {
+        "state": "VT",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 16,
+        "share": 0.0625
+      },
+      {
+        "state": "DE",
+        "websiteFeeProfiles": 1,
+        "allProfiles": 12,
+        "share": 0.0833
+      }
+    ]
+  },
+  "associations": {
+    "sourceDate": "2026-11-08",
+    "membersProfiles": 6575,
+    "profilesWithAnyAssociation": 3711,
+    "organizations": [
+      {
+        "organization": "ASA",
+        "profiles": 2480
+      },
+      {
+        "organization": "NAJA",
+        "profiles": 719
+      },
+      {
+        "organization": "ISA",
+        "profiles": 557
+      },
+      {
+        "organization": "AAA",
+        "profiles": 0
+      }
+    ],
+    "amongWebsiteFeeProfiles": {
+      "profilesWithAnyAssociation": 115,
+      "organizations": [
+        {
+          "organization": "ASA",
+          "profiles": 23
+        },
+        {
+          "organization": "NAJA",
+          "profiles": 74
+        },
+        {
+          "organization": "ISA",
+          "profiles": 26
+        },
+        {
+          "organization": "AAA",
+          "profiles": 0
+        }
+      ]
+    }
+  },
+  "method": [
+    "Directory snapshot: 6,576 public profiles in the FAIR directory API, captured October 21, 2026, in 50 jurisdictions. Listing is not verification; FAIR had verified 0 profiles at capture.",
+    "Website fee review (October 11, 2026): Only reviewed fee wording in FAIR's personal-property scope, quoted from the appraiser's own domain, is kept: 200 profiles. Wording whose service or basis was unclear was excluded (9 domains).",
+    "Hourly medians: For each website, the lowest posted hourly rate in USD. Rates under $40 and non-USD prices are excluded (1 domain is non-USD). Group median and 25th–75th percentile (linear interpolation), rounded to whole dollars. A group needs at least 10 websites. This is a selected sample, not a representative survey or a quote for any named appraiser.",
+    "Fee-structure counts: Keyword classification of the 200 quoted statements (hourly, per item, flat or fixed, minimum, travel, consultation, online, non-contingent). Statements are excerpts, so a missing keyword does not prove a practice is absent.",
+    "State and association counts: Joined to the directory build of November 8, 2026 (6,575 profiles). Counts under 10 are shown as counts only.",
+    "Not measured: Total cost of an assignment, report quality, competence, acceptance by any insurer, court or the IRS."
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
