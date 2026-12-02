@@ -97,3 +97,4 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
 - **Appraiser Verification Checklist:** https://fairappraisers.org/how-to-verify-an-appraiser/
 - **Kaggle Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/appraisily/2026-u-s-appraisal-fee-transparency-report
 - **Zenodo / CERN DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.24748622 ([Zenodo Record 24748622](https://zenodo.org/records/24748622))
+- **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/ratonxi1235/fair-appraisal-fee-report-2026
