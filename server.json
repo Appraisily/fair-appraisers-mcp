@@ -3,7 +3,7 @@
   "name": "org.fairappraisers/mcp",
   "title": "FAIR Appraisers",
   "description": "Search a free public directory of US appraisers by city, state, specialty and intended use.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://fairappraisers.org/mcp",
   "repository": {
     "url": "https://github.com/Appraisily/fair-appraisers-mcp",
