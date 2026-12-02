@@ -8,6 +8,7 @@ Public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io
 - **Machine Discovery:** [https://fairappraisers.org/.well-known/mcp.json](https://fairappraisers.org/.well-known/mcp.json) · [https://mcp.fairappraisers.org/.well-known/mcp.json](https://mcp.fairappraisers.org/.well-known/mcp.json)
 - **Health Check:** [https://mcp.fairappraisers.org/health](https://mcp.fairappraisers.org/health)
 - **Public REST OpenAPI Spec:** [https://fairappraisers.org/openapi.json](https://fairappraisers.org/openapi.json)
+- **Glama MCP Directory:** [https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp) [![FAIR Appraisers MCP server](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp)
 
 ## Overview
 
