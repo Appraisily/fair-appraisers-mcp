@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fair-appraisers": {
+      "type": "streamable-http",
+      "url": "https://mcp.fairappraisers.org/mcp"
+    }
+  }
+}
