@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "FAIR Appraisers: 2026 U.S. Appraisal Fee Transparency Report & Public MCP Server"
+message: "If you use this dataset or MCP server in research, journalism, or AI workflows, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "FAIR Appraisers"
+    website: "https://fairappraisers.org/"
+doi: 10.5281/zenodo.24748622
+version: "1.1.2"
+date-released: "2026-12-02"
+license: CC-BY-4.0
+url: "https://fairappraisers.org/fee-transparency-index/"
+repository-code: "https://github.com/Appraisily/fair-appraisers-mcp"
+keywords:
+  - "personal property appraisal"
+  - "art appraisal fees"
+  - "fee transparency"
+  - "USPAP"
+  - "IRS Form 8283"
+  - "Model Context Protocol"
+  - "MCP"

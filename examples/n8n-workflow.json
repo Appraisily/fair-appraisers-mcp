@@ -1,0 +1,15 @@
+{
+  "name": "FAIR Appraisers Fee Benchmark Lookup",
+  "nodes": [
+    {
+      "name": "Fetch FAIR 2026 Fee Report (CC BY 4.0)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "parameters": {
+        "url": "https://fairappraisers.org/fee-transparency-index/fee-report-2026.json",
+        "method": "GET"
+      }
+    }
+  ],
+  "connections": {}
+}

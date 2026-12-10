@@ -106,3 +106,9 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
 - **Kaggle Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/appraisily/2026-u-s-appraisal-fee-transparency-report
 - **Zenodo / CERN DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.24748622 ([Zenodo Record 24748622](https://zenodo.org/records/24748622))
 - **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/ratonxi1235/fair-appraisal-fee-report-2026
+
+## Interactive Notebook & Agent Framework Examples
+
+- **Google Colab (Executable Python Benchmark):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Appraisily/fair-appraisers-mcp/blob/main/notebooks/appraisal-fee-benchmark-2026.ipynb)
+- **Framework Examples:** See [`examples/`](./examples/) for **LangChain**, **LlamaIndex**, **Vercel AI SDK**, **PydanticAI**, **Continue.dev**, **Block Goose**, **LibreChat**, and **n8n**.
+- **Data Dictionary & Reproducible Verification:** [`docs/data-dictionary.md`](./docs/data-dictionary.md) · [`datapackage.json`](./datapackage.json) · `node scripts/verify-report-counts.mjs`

@@ -1,0 +1,6 @@
+# Block Goose MCP extension for FAIR Appraisers (read-only, zero-auth)
+extensions:
+  fair-appraisers:
+    type: streamable_http
+    uri: https://mcp.fairappraisers.org/mcp
+    enabled: true

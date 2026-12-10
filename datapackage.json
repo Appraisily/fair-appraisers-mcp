@@ -1,0 +1,34 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fair-2026-us-appraisal-fee-report",
+  "title": "FAIR 2026 U.S. Appraisal Fee Report (Fee Transparency Index)",
+  "version": "1.0.0",
+  "homepage": "https://fairappraisers.org/fee-transparency-index/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAIR Public Directory API Snapshot & Website Fee Audit",
+      "path": "https://fairappraisers.org/fee-transparency-index/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "fee-report-2026-csv",
+      "path": "https://fairappraisers.org/fee-transparency-index/fee-report-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "fee-report-2026-json",
+      "path": "https://fairappraisers.org/fee-transparency-index/fee-report-2026.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

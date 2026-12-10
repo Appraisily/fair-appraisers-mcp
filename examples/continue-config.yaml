@@ -1,0 +1,5 @@
+# Continue.dev MCP configuration for FAIR Appraisers (read-only, zero-auth)
+mcpServers:
+  - name: FAIR Appraisers
+    type: streamable-http
+    url: https://mcp.fairappraisers.org/mcp

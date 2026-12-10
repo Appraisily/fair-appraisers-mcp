@@ -1,0 +1,31 @@
+{
+  "title": "FAIR 2026 U.S. Appraisal Fee Transparency Report (Fee Transparency Index)",
+  "upload_type": "dataset",
+  "description": "Empirical CC BY 4.0 benchmark of fee disclosure practices and posted USD hourly rates across 6,576 public U.S. personal-property appraiser profiles in 50 jurisdictions.",
+  "creators": [
+    {
+      "name": "FAIR Appraisers"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "personal property appraisal",
+    "art appraisal",
+    "fee transparency",
+    "USPAP",
+    "IRS Form 8283",
+    "MCP"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://fairappraisers.org/fee-transparency-index/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24748622",
+      "relation": "isIdenticalTo",
+      "scheme": "doi"
+    }
+  ]
+}
