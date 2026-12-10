@@ -39,6 +39,14 @@ Example client configuration:
 }
 ```
 
+### Local Docker / stdio Bridge (Optional)
+
+For MCP hosts that require a local `stdio` process or container image, this repository includes a zero-dependency Node.js bridge (`index.mjs`) and `Dockerfile` that forwards JSON-RPC over `stdio` to `https://mcp.fairappraisers.org/mcp` (override with `FAIR_MCP_URL`):
+
+```bash
+docker build -t fair-appraisers-mcp . && docker run -i --rm fair-appraisers-mcp
+```
+
 ## Available Tools
 
 All tools are annotated `readOnlyHint: true` and `destructiveHint: false`. They do not create leads, send messages, submit reviews, claim profiles, or expose private/admin fields.

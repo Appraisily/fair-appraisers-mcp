@@ -1,0 +1,18 @@
+{
+  "name": "fair-appraisers-mcp",
+  "version": "1.1.2",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP bridge for the public FAIR Appraisers MCP server",
+  "type": "module",
+  "bin": {
+    "fair-appraisers-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Appraisily/fair-appraisers-mcp.git"
+  },
+  "homepage": "https://fairappraisers.org/mcp/"
+}
