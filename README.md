@@ -112,3 +112,15 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
 - **Google Colab (Executable Python Benchmark):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Appraisily/fair-appraisers-mcp/blob/main/notebooks/appraisal-fee-benchmark-2026.ipynb)
 - **Framework Examples:** See [`examples/`](./examples/) for **LangChain**, **LlamaIndex**, **Vercel AI SDK**, **PydanticAI**, **Continue.dev**, **Block Goose**, **LibreChat**, and **n8n**.
 - **Data Dictionary & Reproducible Verification:** [`docs/data-dictionary.md`](./docs/data-dictionary.md) · [`datapackage.json`](./datapackage.json) · `node scripts/verify-report-counts.mjs`
+
+## 1-Click Editor Setup (Cursor & VS Code)
+
+- **Cursor (`.cursor/mcp.json`):**
+  ```json
+  { "mcpServers": { "fair-appraisers": { "url": "https://mcp.fairappraisers.org/mcp" } } }
+  ```
+- **VS Code Copilot (`.vscode/mcp.json`):**
+  ```json
+  { "servers": { "fair-appraisers": { "type": "http", "url": "https://mcp.fairappraisers.org/mcp" } } }
+  ```
+- **Additional Examples:** [`examples/crewai.py`](./examples/crewai.py) · [`examples/open-webui-tool.py`](./examples/open-webui-tool.py) · [`examples/eval-hallucination-benchmark.md`](./examples/eval-hallucination-benchmark.md)
