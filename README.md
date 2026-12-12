@@ -8,7 +8,8 @@ Public, read-only [Model Context Protocol (MCP)](https://modelcontextprotocol.io
 - **Machine Discovery:** [https://fairappraisers.org/.well-known/mcp.json](https://fairappraisers.org/.well-known/mcp.json) · [https://mcp.fairappraisers.org/.well-known/mcp.json](https://mcp.fairappraisers.org/.well-known/mcp.json)
 - **Health Check:** [https://mcp.fairappraisers.org/health](https://mcp.fairappraisers.org/health)
 - **Public REST OpenAPI Spec:** [https://fairappraisers.org/openapi.json](https://fairappraisers.org/openapi.json)
-- **Glama MCP Directory:** [https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp) [![FAIR Appraisers MCP server](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp)
+- **Glama MCP Server & Live Connector (TDQS A · 4.3/5.0):** [Server](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp) · [Hosted Connector](https://glama.ai/mcp/connectors/org.fairappraisers/mcp) [![FAIR Appraisers MCP server](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Appraisily/fair-appraisers-mcp)
+- **GitHub Pages Mirror:** [https://appraisily.github.io/fair-appraisers-mcp/](https://appraisily.github.io/fair-appraisers-mcp/)
 
 ## Overview
 
@@ -81,6 +82,21 @@ Parameters:
 - `object_type` (string, optional): e.g., `painting`, `jewelry`, `antique furniture`, `collectibles`.
 - `location` (string, optional): User location or service area.
 
+### 4. `get_state_fee_summary`
+
+Return state-level or national fee-disclosure counts and posted hourly benchmark medians (`$175/hr` national median, IQR `$133–$250/hr`) from the `CC BY 4.0` 2026 Fee Transparency Report (`citation_url` and `dataset_doi: https://doi.org/10.5281/zenodo.24748622` included on every tool response).
+
+Parameters:
+- `state` (string, optional): Two-letter U.S. state or DC code (e.g., `CA`, `TX`, `FL`, `NY`), or omit for national coverage + top 10 states.
+
+### 5. `get_irs_form_8283_thresholds`
+
+Return official IRS Form 8283 / Publication 561 noncash charitable appraisal dollar thresholds (`$500`, `$5,000`, `$20,000`, `$500,000`) with aggregation and non-contingent fee rules (informational reference only).
+
+Parameters:
+- `estimated_value_usd` (number, optional): Estimated fair market value in USD to highlight the applicable tier.
+- `item_category` (string, optional): Property category (e.g., `painting`, `art`, `antiques`, `jewelry`).
+
 ## Example Prompts
 
 - *"Use FAIR to find fine art appraisers near Des Moines, Iowa."*
@@ -106,6 +122,8 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
 - **Kaggle Dataset (CC BY 4.0):** https://www.kaggle.com/datasets/appraisily/2026-u-s-appraisal-fee-transparency-report
 - **Zenodo / CERN DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.24748622 ([Zenodo Record 24748622](https://zenodo.org/records/24748622))
 - **Hugging Face Dataset (CC BY 4.0):** https://huggingface.co/datasets/ratonxi1235/fair-appraisal-fee-report-2026
+- **Hugging Face Interactive Explorer Space:** https://huggingface.co/spaces/ratonxi1235/fair-appraisal-fee-explorer
+- **Live Transparency JSON Feed:** https://fairappraisers.org/transparency/latest.json
 
 ## Interactive Notebook & Agent Framework Examples
 
