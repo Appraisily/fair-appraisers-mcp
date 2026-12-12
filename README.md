@@ -124,3 +124,6 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
   { "servers": { "fair-appraisers": { "type": "http", "url": "https://mcp.fairappraisers.org/mcp" } } }
   ```
 - **Additional Examples:** [`examples/crewai.py`](./examples/crewai.py) · [`examples/open-webui-tool.py`](./examples/open-webui-tool.py) · [`examples/eval-hallucination-benchmark.md`](./examples/eval-hallucination-benchmark.md)
+
+### Zed Editor (`#068`)
+Copy [`examples/zed-settings.json`](examples/zed-settings.json) into your Zed `settings.json` (`context_servers`) to connect to `https://mcp.fairappraisers.org/mcp` over remote Streamable HTTP with zero API keys.

@@ -1,0 +1,14 @@
+{
+  "context_servers": {
+    "fair-appraisers": {
+      "command": {
+        "path": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.fairappraisers.org/mcp"
+        ]
+      }
+    }
+  }
+}
