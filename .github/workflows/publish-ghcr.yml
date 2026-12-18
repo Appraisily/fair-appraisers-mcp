@@ -1,0 +1,42 @@
+name: Publish GHCR Container
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - "Dockerfile"
+      - "src/**"
+      - "package.json"
+      - ".github/workflows/publish-ghcr.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: |
+            ghcr.io/appraisily/fair-appraisers-mcp:latest
+            ghcr.io/appraisily/fair-appraisers-mcp:${{ github.sha }}
+          labels: |
+            org.opencontainers.image.source=https://github.com/Appraisily/fair-appraisers-mcp
+            org.opencontainers.image.description=Zero-auth read-only FAIR Appraisers MCP server (6,576 U.S. appraiser profiles + 2026 CC BY 4.0 Fee Report)
+            org.opencontainers.image.licenses=MIT
