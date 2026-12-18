@@ -145,3 +145,6 @@ This repository also mirrors the aggregated, zero-PII benchmark data from the **
 
 ### Zed Editor (`#068`)
 Copy [`examples/zed-settings.json`](examples/zed-settings.json) into your Zed `settings.json` (`context_servers`) to connect to `https://mcp.fairappraisers.org/mcp` over remote Streamable HTTP with zero API keys.
+
+### Cost Estimator Formulas ()
+Open estimation formulas powering the FAIR Cost Calculator live in [](./packages/cost-estimator/costCalculatorModel.ts) (, [live tool](https://fairappraisers.org/art-appraisal-cost-calculator/)).
