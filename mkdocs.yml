@@ -1,0 +1,9 @@
+site_name: FAIR Appraisers — Open Consumer & Developer Guide
+site_url: https://fair-appraisers-mcp.readthedocs.io/
+site_description: Independent U.S. personal-property appraiser verification guide, 2026 Appraisal Fee Transparency Report (CC BY 4.0, CERN DOI 10.5281/zenodo.24748622), and zero-auth Streamable HTTP MCP / OpenAPI documentation.
+repo_url: https://github.com/Appraisily/fair-appraisers-mcp
+nav:
+  - Home: index.md
+  - 2026 Fee Benchmarks: fee-benchmarks.md
+  - Verifying an Appraiser: verify-appraiser.md
+  - Remote MCP & OpenAPI: mcp-openapi.md
